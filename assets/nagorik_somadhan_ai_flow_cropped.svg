@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 84 1472 512" width="1472" height="512" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">নাগরিক সমাধান AI · system flow</title>
+<desc id="d">Citizen submits a complaint on a Django website, the ML engine analyses it, data is saved, an admin reviews and assigns it, and the citizen tracks the status.</desc>
+<defs><marker id="m" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#446E4A"/></marker></defs>
+<style>
+text{font-family:'Noto Sans Bengali','Hind Siliguri',Arial,sans-serif}
+.title{fill:#150900;font-size:19px;font-weight:bold}
+.cap{fill:#56402B;font-size:13px;font-weight:bold}
+.lbl{fill:#29190A;font-size:13px}
+.muted{fill:#70573D;font-size:11.5px}
+.wire{fill:none;stroke:#446E4A;stroke-width:1.5;opacity:.45}
+.flow{fill:none;stroke-width:5;stroke-linecap:round;stroke-dasharray:.1 1;stroke-dashoffset:.1;opacity:0;animation:go 10s linear infinite}
+.hi{opacity:0;animation:hi 10s ease-in-out infinite}
+.scan{animation:scan 10s linear infinite}
+@keyframes go{0%{stroke-dashoffset:.1;opacity:1}12%{stroke-dashoffset:-1;opacity:1}13%,100%{stroke-dashoffset:-1;opacity:0}}
+@keyframes hi{0%,100%{opacity:0}4%,18%{opacity:1}28%{opacity:0}}
+@keyframes scan{0%{transform:translateY(0);opacity:1}15%{transform:translateY(150px);opacity:1}17%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.flow,.hi,.scan{animation:none}.scan{opacity:0}}
+</style>
+<rect x="14" y="84" width="1472" height="512" fill="#FDFAF5"/>
+<rect x="30" y="110" width="260" height="270" rx="12" fill="#F7EEE0" stroke="#DFCAB5"/>
+<rect class="hi" x="30" y="110" width="260" height="270" rx="12" fill="none" stroke="#FF1A00" stroke-width="3" style="animation-delay:0s"/>
+<text x="46" y="138" class="cap">১. Citizen Website</text>
+<text x="46" y="162" class="muted">অভিযোগ জমা ফর্ম</text>
+<rect x="46" y="175" width="228" height="130" rx="8" fill="#FDFAF5" stroke="#DFCAB5"/>
+<text x="60" y="208" class="lbl">আমাদের রাস্তায় বড় গর্ত,</text>
+<text x="60" y="234" class="lbl">প্রায়ই দুর্ঘটনা ঘটছে।</text>
+<g class="hi" style="animation-delay:1.2s"><rect x="141" y="190" width="62" height="24" fill="none" stroke="#FF1A00" stroke-width="2"/></g>
+<g class="hi" style="animation-delay:1.8s"><rect x="98" y="217" width="64" height="24" fill="none" stroke="#0A61F4" stroke-width="2"/></g>
+<rect class="scan" x="50" y="180" width="220" height="3" fill="#FF1A00"/>
+<rect x="46" y="325" width="228" height="34" rx="7" fill="#FDFAF5" stroke="#FF1A00"/>
+<rect class="hi" x="46" y="325" width="228" height="34" rx="7" fill="#FF1A00" fill-opacity=".18" style="animation-delay:0.8s"/>
+<text x="58" y="347" class="lbl">Submit → Tracking ID</text>
+<rect x="350" y="110" width="220" height="270" rx="12" fill="#F7EEE0" stroke="#DFCAB5"/>
+<rect class="hi" x="350" y="110" width="220" height="270" rx="12" fill="none" stroke="#75D41D" stroke-width="3" style="animation-delay:1.5s"/>
+<text x="366" y="138" class="cap">২. Django Backend</text>
+<rect x="366" y="155" width="188" height="34" rx="7" fill="#FDFAF5" stroke="#75D41D"/>
+<rect class="hi" x="366" y="155" width="188" height="34" rx="7" fill="#75D41D" fill-opacity=".18" style="animation-delay:1.7s"/>
+<text x="378" y="177" class="lbl">Login / Accounts</text>
+<rect x="366" y="207" width="188" height="34" rx="7" fill="#FDFAF5" stroke="#75D41D"/>
+<rect class="hi" x="366" y="207" width="188" height="34" rx="7" fill="#75D41D" fill-opacity=".18" style="animation-delay:1.95s"/>
+<text x="378" y="229" class="lbl">Form validation</text>
+<rect x="366" y="259" width="188" height="34" rx="7" fill="#FDFAF5" stroke="#75D41D"/>
+<rect class="hi" x="366" y="259" width="188" height="34" rx="7" fill="#75D41D" fill-opacity=".18" style="animation-delay:2.2s"/>
+<text x="378" y="281" class="lbl">Complaint model</text>
+<rect x="366" y="311" width="188" height="34" rx="7" fill="#FDFAF5" stroke="#75D41D"/>
+<rect class="hi" x="366" y="311" width="188" height="34" rx="7" fill="#75D41D" fill-opacity=".18" style="animation-delay:2.45s"/>
+<text x="378" y="333" class="lbl">ML engine call</text>
+<rect x="630" y="110" width="260" height="270" rx="12" fill="#F7EEE0" stroke="#DFCAB5"/>
+<rect class="hi" x="630" y="110" width="260" height="270" rx="12" fill="none" stroke="#0A61F4" stroke-width="3" style="animation-delay:3s"/>
+<text x="646" y="138" class="cap">৩. ML Engine</text>
+<rect x="646" y="155" width="228" height="34" rx="7" fill="#FDFAF5" stroke="#0A61F4"/>
+<rect class="hi" x="646" y="155" width="228" height="34" rx="7" fill="#0A61F4" fill-opacity=".18" style="animation-delay:3.2s"/>
+<text x="658" y="177" class="lbl">Category prediction</text>
+<rect x="646" y="207" width="228" height="34" rx="7" fill="#FDFAF5" stroke="#0A61F4"/>
+<rect class="hi" x="646" y="207" width="228" height="34" rx="7" fill="#0A61F4" fill-opacity=".18" style="animation-delay:3.5s"/>
+<text x="658" y="229" class="lbl">Severity prediction</text>
+<rect x="646" y="259" width="228" height="34" rx="7" fill="#FDFAF5" stroke="#0A61F4"/>
+<rect class="hi" x="646" y="259" width="228" height="34" rx="7" fill="#0A61F4" fill-opacity=".18" style="animation-delay:3.8000000000000003s"/>
+<text x="658" y="281" class="lbl">Department recommendation</text>
+<rect x="646" y="311" width="228" height="34" rx="7" fill="#FDFAF5" stroke="#0A61F4"/>
+<rect class="hi" x="646" y="311" width="228" height="34" rx="7" fill="#0A61F4" fill-opacity=".18" style="animation-delay:4.1s"/>
+<text x="658" y="333" class="lbl">Similarity / Duplicate</text>
+<rect x="950" y="110" width="200" height="270" rx="12" fill="#F7EEE0" stroke="#DFCAB5"/>
+<rect class="hi" x="950" y="110" width="200" height="270" rx="12" fill="none" stroke="#FF7300" stroke-width="3" style="animation-delay:4.5s"/>
+<text x="966" y="138" class="cap">৪. Database</text>
+<rect x="966" y="165" width="168" height="34" rx="7" fill="#FDFAF5" stroke="#FF7300"/>
+<rect class="hi" x="966" y="165" width="168" height="34" rx="7" fill="#FF7300" fill-opacity=".18" style="animation-delay:4.7s"/>
+<text x="978" y="187" class="lbl">Complaint data</text>
+<rect x="966" y="225" width="168" height="34" rx="7" fill="#FDFAF5" stroke="#FF7300"/>
+<rect class="hi" x="966" y="225" width="168" height="34" rx="7" fill="#FF7300" fill-opacity=".18" style="animation-delay:4.95s"/>
+<text x="978" y="247" class="lbl">AI prediction</text>
+<rect x="966" y="285" width="168" height="34" rx="7" fill="#FDFAF5" stroke="#FF7300"/>
+<rect class="hi" x="966" y="285" width="168" height="34" rx="7" fill="#FF7300" fill-opacity=".18" style="animation-delay:5.2s"/>
+<text x="978" y="307" class="lbl">Status + notes</text>
+<rect x="1210" y="110" width="260" height="270" rx="12" fill="#F7EEE0" stroke="#DFCAB5"/>
+<rect class="hi" x="1210" y="110" width="260" height="270" rx="12" fill="none" stroke="#00C353" stroke-width="3" style="animation-delay:6s"/>
+<text x="1226" y="138" class="cap">৫. Admin Panel</text>
+<rect x="1226" y="155" width="228" height="34" rx="7" fill="#FDFAF5" stroke="#00C353"/>
+<rect class="hi" x="1226" y="155" width="228" height="34" rx="7" fill="#00C353" fill-opacity=".18" style="animation-delay:6.2s"/>
+<text x="1238" y="177" class="lbl">AI prediction review</text>
+<rect x="1226" y="207" width="228" height="34" rx="7" fill="#FDFAF5" stroke="#00C353"/>
+<rect class="hi" x="1226" y="207" width="228" height="34" rx="7" fill="#00C353" fill-opacity=".18" style="animation-delay:6.5s"/>
+<text x="1238" y="229" class="lbl">Department assign</text>
+<rect x="1226" y="259" width="228" height="34" rx="7" fill="#FDFAF5" stroke="#00C353"/>
+<rect class="hi" x="1226" y="259" width="228" height="34" rx="7" fill="#00C353" fill-opacity=".18" style="animation-delay:6.8s"/>
+<text x="1238" y="281" class="lbl">Status management</text>
+<rect x="1226" y="311" width="228" height="34" rx="7" fill="#FDFAF5" stroke="#00C353"/>
+<rect class="hi" x="1226" y="311" width="228" height="34" rx="7" fill="#00C353" fill-opacity=".18" style="animation-delay:7.1s"/>
+<text x="1238" y="333" class="lbl">Resolution notes</text>
+<path d="M290 245H348" class="wire" marker-end="url(#m)"/><path d="M290 245H348" class="flow" pathLength="1" stroke="#FF1A00" style="animation-delay:0.8s"/>
+<path d="M570 225H628" class="wire" marker-end="url(#m)"/><path d="M570 225H628" class="flow" pathLength="1" stroke="#75D41D" style="animation-delay:2.4s"/>
+<path d="M630 275H572" class="wire" marker-end="url(#m)"/><path d="M630 275H572" class="flow" pathLength="1" stroke="#0A61F4" style="animation-delay:3.8s"/>
+<path d="M460 380V420H1050V382" class="wire" marker-end="url(#m)"/><path d="M460 380V420H1050V382" class="flow" pathLength="1" stroke="#75D41D" style="animation-delay:4.2s"/>
+<text x="690" y="442" class="muted">complaint + prediction save</text>
+<path d="M1150 225H1208" class="wire" marker-end="url(#m)"/><path d="M1150 225H1208" class="flow" pathLength="1" stroke="#FF7300" style="animation-delay:5.4s"/>
+<path d="M1210 275H1152" class="wire" marker-end="url(#m)"/><path d="M1210 275H1152" class="flow" pathLength="1" stroke="#00C353" style="animation-delay:7s"/>
+<rect x="350" y="480" width="800" height="100" rx="12" fill="#F7EEE0" stroke="#DFCAB5"/>
+<rect class="hi" x="350" y="480" width="800" height="100" rx="12" fill="none" stroke="#FF1A00" stroke-width="3" style="animation-delay:8s"/>
+<text x="366" y="508" class="cap">৬. Citizen Tracking</text>
+<rect x="366" y="525" width="180" height="34" rx="7" fill="#FDFAF5" stroke="#FF1A00"/>
+<rect class="hi" x="366" y="525" width="180" height="34" rx="7" fill="#FF1A00" fill-opacity=".18" style="animation-delay:8.2s"/>
+<text x="378" y="547" class="lbl">My Complaints</text>
+<rect x="561" y="525" width="180" height="34" rx="7" fill="#FDFAF5" stroke="#FF1A00"/>
+<rect class="hi" x="561" y="525" width="180" height="34" rx="7" fill="#FF1A00" fill-opacity=".18" style="animation-delay:8.399999999999999s"/>
+<text x="573" y="547" class="lbl">Complaint detail</text>
+<rect x="756" y="525" width="180" height="34" rx="7" fill="#FDFAF5" stroke="#FF1A00"/>
+<rect class="hi" x="756" y="525" width="180" height="34" rx="7" fill="#FF1A00" fill-opacity=".18" style="animation-delay:8.6s"/>
+<text x="768" y="547" class="lbl">Tracking ID search</text>
+<rect x="951" y="525" width="180" height="34" rx="7" fill="#FDFAF5" stroke="#FF1A00"/>
+<rect class="hi" x="951" y="525" width="180" height="34" rx="7" fill="#FF1A00" fill-opacity=".18" style="animation-delay:8.799999999999999s"/>
+<text x="963" y="547" class="lbl">Notification</text>
+<path d="M1340 380V530H1152" class="wire" marker-end="url(#m)"/><path d="M1340 380V530H1152" class="flow" pathLength="1" stroke="#00C353" style="animation-delay:7.6s"/>
+<path d="M350 530H160V382" class="wire" marker-end="url(#m)"/><path d="M350 530H160V382" class="flow" pathLength="1" stroke="#FF1A00" style="animation-delay:8.8s"/>
+<text x="1180" y="555" class="muted">status update</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4NGUyYzJkZS1hNDkxLTQ2MGYtOGUwZC0xOTdjNjhiNjUwOTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGkqhrAtqD8xpRsmDbevAEYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyYmQwNjZmNC00NDFiLTQ5M2MtYTdjNC1jYTUwODAyZGNkMWJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo0CF7BAxGg971Xi/askEN3gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggd//B9pKXrndaeEOUgJwVPmeFyShk4EAGJ7rddNbkIgukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDZ6vwZgLvherH/ltza7G0cAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINctjGAVkDHZara5AkkmHgkxjA89y2LIrmYdKs6s9QRfZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSsyZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjg0ZTJjMmRlLWE0OTEtNDYwZi04ZTBkLTE5N2M2OGI2NTA5NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmVmNDFjZWNkLTY4NzctNDNkZC04NTNmLWY3MTBhZDVjMWE3N3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB3/8H2kpeud1p4Q5SAnBU+Z4XJKGTgQAYnut101uQiC6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggZBWZhAZ7n7MXVpEHoupmk6BXkRC+0emJ4u14PG6/p4qiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg6isALCX4ofzGGVCwo2FJYPbuRGtSiYqBEp/t4IqG8Dd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOn664X0YbomAbwHaaiXXJ/zDzdnlFNn8a/kppVyWSfIR7GwDYTS+2kRfpTpoS0wLT4xEE3qab4Q+/ThIR3CyoM=</c2pa:manifest></metadata></svg>
