@@ -119,6 +119,9 @@
 <img src="./assets/tech-stack.svg" alt="Tech Stack Orbit" width="820"/>
 
 <img src="./assets/object_detection_flow.svg" alt="Tech Stack Orbit" width="820"/>
+
+<img src="./assets/nagorik_somadhan_ai_flow_cropped.svg" alt="Nagorik Somadhan AI Flow" width="820"/>
+
   <!-- GitHub Star Badge -->
   <p align="center">
     <a href="https://stars.github.com/profiles/eshat69/">
@@ -126,6 +129,8 @@
     </a>
   </p>
 </div>
+
+
 <!-- Clear float for better alignment of the following content -->
 <br style="clear:both;">
 <!-- Activity Graph and Snake Animation -->
