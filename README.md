@@ -121,6 +121,8 @@
 
 <img src="./assets/nagorik_somadhan_ai_flow_cropped.svg" alt="Nagorik Somadhan AI Flow" width="830"/>
 
+<img src="./assets/AI_Cybersecurity.svg" alt="Nagorik Somadhan AI Flow" width="830"/>
+
   <!-- GitHub Star Badge -->
   <p align="center">
     <a href="https://stars.github.com/profiles/eshat69/">
